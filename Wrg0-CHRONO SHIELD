@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Chrono Shield | Soporte de Red</title>
+    <style>
+        body { background: #0a0a0a; color: #00ff41; font-family: 'Courier New', monospace; padding: 20px; }
+        .container { max-width: 800px; margin: auto; border: 1px solid #00ff41; padding: 20px; box-shadow: 0 0 15px #00ff41; }
+        h1 { text-align: center; text-transform: uppercase; border-bottom: 2px solid #00ff41; }
+        .step { margin-bottom: 20px; padding: 10px; background: #1a1a1a; }
+        .status { color: #ff3e3e; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Centro de Activación Chrono Shield</h1>
+        <p>Estado del Core: <span class="status">MONITOREANDO</span></p>
+        
+        <div class="step">
+            <h3>Paso 1: Descarga la App</h3>
+            <p>Instala WireGuard desde la Play Store o App Store.</p>
+        </div>
+
+        <div class="step">
+            <h3>Paso 2: Escanea tu QR Personal</h3>
+            <p>Usa el código único que te envió el Administrador (Dani).</p>
+        </div>
+
+        <div class="step">
+            <h3>Paso 3: Verificación de Handshake</h3>
+            <p>Si el túnel no conecta (4G/LTE), activa el modo avión 5 segundos y vuelve a intentar.</p>
+        </div>
+    </div>
+</body>
+</html>
